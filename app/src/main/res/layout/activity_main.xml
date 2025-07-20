@@ -31,7 +31,7 @@
             android:layout_alignBottom="@+id/mainBanner"
             android:layout_margin="1dp"
             android:gravity="center"
-            android:text="Welcome to Campus Life - Your Pocket Guide to University of Waikato"
+            android:text="@string/banner_text"
             android:textColor="@color/white"/>
     </RelativeLayout>
 
@@ -39,7 +39,8 @@
       android:layout_width="match_parent"
       android:layout_height="0dp"
       android:layout_weight="1"
-      android:orientation="vertical">
+      android:orientation="vertical"
+      android:background="@color/green">
 
       <!-- First row -->
       <LinearLayout
@@ -57,19 +58,23 @@
               android:gravity="center">
 
               <ImageButton
+                  android:id="@+id/facilitiesButton"
                   android:layout_width="match_parent"
                   android:layout_height="0dp"
                   android:layout_weight="3"
                   android:scaleType="fitCenter"
                   android:adjustViewBounds="true"
-                  android:src="@drawable/img_btn_facilities"/>
+                  android:src="@drawable/img_btn_facilities"
+                  android:background="@color/green"
+                  android:onClick="facilitiesButtonClick"/>
 
               <TextView
                   android:layout_width="wrap_content"
                   android:layout_height="0dp"
                   android:layout_weight="1"
-                  android:text="Facilities"
-                  android:layout_gravity="center_horizontal"/>
+                  android:text="@string/facilities"
+                  android:layout_gravity="center_horizontal"
+                  android:textColor="@color/white"/>
 
           </LinearLayout>
 
@@ -87,14 +92,16 @@
                   android:layout_weight="3"
                   android:scaleType="fitCenter"
                   android:adjustViewBounds="true"
-                  android:src="@drawable/img_btn_events"/>
+                  android:src="@drawable/img_btn_events"
+                  android:background="@color/green"/>
 
               <TextView
                   android:layout_width="wrap_content"
                   android:layout_height="0dp"
                   android:layout_weight="1"
-                  android:text="Events"
-                  android:layout_gravity="center_horizontal"/>
+                  android:text="@string/events"
+                  android:layout_gravity="center_horizontal"
+                  android:textColor="@color/white"/>
 
           </LinearLayout>
 
@@ -121,14 +128,16 @@
                   android:layout_weight="3"
                   android:scaleType="fitCenter"
                   android:adjustViewBounds="true"
-                  android:src="@drawable/img_btn_clubs"/>
+                  android:src="@drawable/img_btn_clubs"
+                  android:background="@color/green"/>
 
               <TextView
                   android:layout_width="wrap_content"
                   android:layout_height="0dp"
                   android:layout_weight="1"
-                  android:text="Clubs"
-                  android:layout_gravity="center_horizontal"/>
+                  android:text="@string/clubs"
+                  android:layout_gravity="center_horizontal"
+                  android:textColor="@color/white"/>
 
           </LinearLayout>
 
@@ -146,14 +155,16 @@
                   android:layout_weight="3"
                   android:scaleType="fitCenter"
                   android:adjustViewBounds="true"
-                  android:src="@drawable/img_btn_support"/>
+                  android:src="@drawable/img_btn_support"
+                  android:background="@color/green"/>
 
               <TextView
                   android:layout_width="wrap_content"
                   android:layout_height="0dp"
                   android:layout_weight="1"
-                  android:text="Support"
-                  android:layout_gravity="center_horizontal"/>
+                  android:text="@string/support"
+                  android:layout_gravity="center_horizontal"
+                  android:textColor="@color/white"/>
 
           </LinearLayout>
 

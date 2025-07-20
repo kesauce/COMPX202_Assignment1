@@ -1,6 +1,8 @@
 package com.example.compx202_assignment1;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.ImageButton;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -21,4 +23,11 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
     }
+
+    public void facilitiesButtonClick(View view)
+    {
+        ImageButton btn = findViewById(R.id.facilitiesButton);
+        btn.setBackgroundColor(getColor(R.color.lightgreen));
+    }
 }
+
