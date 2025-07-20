@@ -9,9 +9,35 @@
     tools:context=".MainActivity"
     android:orientation="vertical">
 
-<ImageView
-    android:layout_width="50dp"
-    android:layout_height="0dp"
-    android:layout_weight="1"
-    android:src="@drawable/img_main_banner"/>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/mainBanner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/img_main_banner"/>
+
+        <TextView
+            android:id="@+id/textBanner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/mainBanner"
+            android:layout_alignTop="@+id/mainBanner"
+            android:layout_alignRight="@+id/mainBanner"
+            android:layout_alignBottom="@+id/mainBanner"
+            android:layout_margin="1dp"
+            android:gravity="center"
+            android:text="Welcome to Campus Life - Your Pocket Guide to University of Waikato"
+            android:textColor="@color/white"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+    </RelativeLayout>
 </LinearLayout>
