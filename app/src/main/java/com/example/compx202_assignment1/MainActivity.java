@@ -3,6 +3,7 @@ package com.example.compx202_assignment1;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.ImageButton;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -24,10 +25,40 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 
-    public void facilitiesButtonClick(View view)
+    public void facilitiesToast(View view)
     {
-        ImageButton btn = findViewById(R.id.facilitiesButton);
-        btn.setBackgroundColor(getColor(R.color.lightgreen));
+        CharSequence text = "Opened facilities";
+        int duration = Toast.LENGTH_SHORT;
+
+        Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
+        toast.show();
+    }
+
+    public void eventsToast(View view)
+    {
+        CharSequence text = "Opened events";
+        int duration = Toast.LENGTH_SHORT;
+
+        Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
+        toast.show();
+    }
+
+    public void clubsToast(View view)
+    {
+        CharSequence text = "Opened clubs";
+        int duration = Toast.LENGTH_SHORT;
+
+        Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
+        toast.show();
+    }
+
+    public void supportToast(View view)
+    {
+        CharSequence text = "Opened support";
+        int duration = Toast.LENGTH_SHORT;
+
+        Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
+        toast.show();
     }
 }
 

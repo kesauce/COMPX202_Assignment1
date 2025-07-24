@@ -67,7 +67,8 @@
                   android:scaleType="fitCenter"
                   android:adjustViewBounds="true"
                   android:src="@drawable/img_btn_facilities"
-                  android:background="@drawable/button_selector"/>
+                  android:background="@drawable/button_selector"
+                  android:onClick="facilitiesToast"/>
 
               <TextView
                   android:layout_width="wrap_content"
@@ -94,7 +95,8 @@
                   android:scaleType="fitCenter"
                   android:adjustViewBounds="true"
                   android:src="@drawable/img_btn_events"
-                  android:background="@drawable/button_selector"/>
+                  android:background="@drawable/button_selector"
+                  android:onClick="eventsToast"/>
 
               <TextView
                   android:layout_width="wrap_content"
@@ -130,7 +132,8 @@
                   android:scaleType="fitCenter"
                   android:adjustViewBounds="true"
                   android:src="@drawable/img_btn_clubs"
-                  android:background="@drawable/button_selector"/>
+                  android:background="@drawable/button_selector"
+                  android:onClick="clubsToast"/>
 
               <TextView
                   android:layout_width="wrap_content"
@@ -157,7 +160,8 @@
                   android:scaleType="fitCenter"
                   android:adjustViewBounds="true"
                   android:src="@drawable/img_btn_support"
-                  android:background="@drawable/button_selector"/>
+                  android:background="@drawable/button_selector"
+                  android:onClick="supportToast"/>
 
               <TextView
                   android:layout_width="wrap_content"
