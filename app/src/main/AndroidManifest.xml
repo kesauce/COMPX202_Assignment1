@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.COMPX202_Assignment1">
         <activity
-            android:name=".Facilities"
+            android:name=".DetailsActivity"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
