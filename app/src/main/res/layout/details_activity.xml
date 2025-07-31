@@ -35,7 +35,7 @@
                 android:layout_gravity="center"/>
 
             <TextView
-                android:id="@+id/textBanner"
+                android:id="@+id/bannerText"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_alignLeft="@+id/mainBanner"

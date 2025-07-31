@@ -30,7 +30,7 @@ public class DetailsActivity extends AppCompatActivity {
 
         // Grab the views to change
         ImageView pageLogo = (ImageView)findViewById(R.id.pageLogo);
-        TextView textBanner = (TextView)findViewById(R.id.textBanner);
+        TextView bannerText = (TextView)findViewById(R.id.bannerText);
         TextView mainText = (TextView)findViewById(R.id.mainText);
 
 
@@ -39,5 +39,10 @@ public class DetailsActivity extends AppCompatActivity {
         String imageName = imagesArray[typeIndex];
         int imageID = getResources().getIdentifier(imageName, "drawable", getPackageName());
         pageLogo.setImageResource(imageID);
+
+        // Find the text banner
+        String[] bannerArray = getResources().getStringArray(R.array.string_array_banner);
+        String bannerName = bannerArray[typeIndex];
+        bannerText.setText(bannerName);
     }
 }
