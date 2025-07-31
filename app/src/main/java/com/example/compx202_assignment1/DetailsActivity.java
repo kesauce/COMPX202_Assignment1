@@ -11,6 +11,8 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import org.w3c.dom.Text;
+
 public class DetailsActivity extends AppCompatActivity {
 
     @Override
@@ -31,6 +33,7 @@ public class DetailsActivity extends AppCompatActivity {
         // Grab the views to change
         ImageView pageLogo = (ImageView)findViewById(R.id.pageLogo);
         TextView bannerText = (TextView)findViewById(R.id.bannerText);
+        TextView titleText = (TextView)findViewById(R.id.titleText);
         TextView mainText = (TextView)findViewById(R.id.mainText);
 
 
@@ -44,5 +47,10 @@ public class DetailsActivity extends AppCompatActivity {
         String[] bannerArray = getResources().getStringArray(R.array.string_array_banner);
         String bannerName = bannerArray[typeIndex];
         bannerText.setText(bannerName);
+
+        // Find the title text
+        String[] titleArray = getResources().getStringArray(R.array.string_array_titles);
+        String titleName = titleArray[typeIndex];
+        titleText.setText(titleName);
     }
 }
