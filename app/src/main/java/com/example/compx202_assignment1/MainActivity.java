@@ -1,5 +1,6 @@
 package com.example.compx202_assignment1;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.ImageButton;
@@ -27,38 +28,58 @@ public class MainActivity extends AppCompatActivity {
 
     public void facilitiesToast(View view)
     {
+        // User alert (toast)
         CharSequence text = "Opened facilities";
         int duration = Toast.LENGTH_SHORT;
 
         Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
         toast.show();
+
+        // Move to the details page
+        Intent intent = new Intent(this, DetailsActivity.class);
+        startActivity(intent);
     }
 
     public void eventsToast(View view)
     {
+        // User alert (toast)
         CharSequence text = "Opened events";
         int duration = Toast.LENGTH_SHORT;
 
         Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
         toast.show();
+
+        // Move to the details page
+        Intent intent = new Intent(this, DetailsActivity.class);
+        startActivity(intent);
     }
 
     public void clubsToast(View view)
     {
+        // User alert (toast)
         CharSequence text = "Opened clubs";
         int duration = Toast.LENGTH_SHORT;
 
         Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
         toast.show();
+
+        // Move to the details page
+        Intent intent = new Intent(this, DetailsActivity.class);
+        startActivity(intent);
     }
 
     public void supportToast(View view)
     {
+        // User alert (toast)
         CharSequence text = "Opened support";
         int duration = Toast.LENGTH_SHORT;
 
         Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
         toast.show();
+
+        // Move to the details page
+        Intent intent = new Intent(this, DetailsActivity.class);
+        startActivity(intent);
     }
 }
 
