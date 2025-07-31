@@ -52,5 +52,10 @@ public class DetailsActivity extends AppCompatActivity {
         String[] titleArray = getResources().getStringArray(R.array.string_array_titles);
         String titleName = titleArray[typeIndex];
         titleText.setText(titleName);
+
+        // Find the main text
+        String[] mainArray = getResources().getStringArray(R.array.string_array_content);
+        String mainName = mainArray[typeIndex];
+        mainText.setText(mainName);
     }
 }
