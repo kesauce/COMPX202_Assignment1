@@ -2,6 +2,8 @@ package com.example.compx202_assignment1;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.widget.ImageView;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -24,6 +26,18 @@ public class DetailsActivity extends AppCompatActivity {
 
         // Grabbing the intent from the previous activity
         Intent intent = getIntent();
-        String type = intent.getStringExtra("detailsType");
+        int typeIndex = intent.getIntExtra("detailsType", 0);
+
+        // Grab the views to change
+        ImageView pageLogo = (ImageView)findViewById(R.id.pageLogo);
+        TextView textBanner = (TextView)findViewById(R.id.textBanner);
+        TextView mainText = (TextView)findViewById(R.id.mainText);
+
+
+        // Find the image
+        String[] imagesArray = getResources().getStringArray(R.array.string_array_images);
+        String imageName = imagesArray[typeIndex];
+        int imageID = getResources().getIdentifier(imageName, "drawable", getPackageName());
+        pageLogo.setImageResource(imageID);
     }
 }

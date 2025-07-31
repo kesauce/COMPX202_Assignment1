@@ -38,7 +38,7 @@ public class MainActivity extends AppCompatActivity {
         // Move to the details page and pass the type of details needed
         Intent intent = new Intent(this, DetailsActivity.class);
 
-        intent.putExtra("detailsType", "facilities");
+        intent.putExtra("detailsType", 0);
 
         startActivity(intent);
     }
@@ -55,7 +55,7 @@ public class MainActivity extends AppCompatActivity {
         // Move to the details page and pass the type of details needed
         Intent intent = new Intent(this, DetailsActivity.class);
 
-        intent.putExtra("detailsType", "events");
+        intent.putExtra("detailsType", 1);
 
         startActivity(intent);
     }
@@ -72,7 +72,7 @@ public class MainActivity extends AppCompatActivity {
         // Move to the details page and pass the type of details needed
         Intent intent = new Intent(this, DetailsActivity.class);
 
-        intent.putExtra("detailsType", "clubs");
+        intent.putExtra("detailsType", 2);
 
         startActivity(intent);
     }
@@ -89,7 +89,7 @@ public class MainActivity extends AppCompatActivity {
         // Move to the details page and pass the type of details needed
         Intent intent = new Intent(this, DetailsActivity.class);
 
-        intent.putExtra("detailsType", "support");
+        intent.putExtra("detailsType", 3);
 
         startActivity(intent);
     }

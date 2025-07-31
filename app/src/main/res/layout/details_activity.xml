@@ -46,7 +46,8 @@
                 android:gravity="center"
                 android:text="@string/facilities"
                 android:textColor="@color/white"
-                android:layout_gravity="center"/>
+                android:layout_gravity="center"
+                android:textSize="40sp"/>
         </LinearLayout>
     </RelativeLayout>
 
