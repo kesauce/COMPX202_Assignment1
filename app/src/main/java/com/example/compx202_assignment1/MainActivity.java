@@ -35,8 +35,11 @@ public class MainActivity extends AppCompatActivity {
         Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
         toast.show();
 
-        // Move to the details page
+        // Move to the details page and pass the type of details needed
         Intent intent = new Intent(this, DetailsActivity.class);
+
+        intent.putExtra("detailsType", "facilities");
+
         startActivity(intent);
     }
 
@@ -49,8 +52,11 @@ public class MainActivity extends AppCompatActivity {
         Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
         toast.show();
 
-        // Move to the details page
+        // Move to the details page and pass the type of details needed
         Intent intent = new Intent(this, DetailsActivity.class);
+
+        intent.putExtra("detailsType", "events");
+
         startActivity(intent);
     }
 
@@ -63,8 +69,11 @@ public class MainActivity extends AppCompatActivity {
         Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
         toast.show();
 
-        // Move to the details page
+        // Move to the details page and pass the type of details needed
         Intent intent = new Intent(this, DetailsActivity.class);
+
+        intent.putExtra("detailsType", "clubs");
+
         startActivity(intent);
     }
 
@@ -77,8 +86,11 @@ public class MainActivity extends AppCompatActivity {
         Toast toast = Toast.makeText(this /* MyActivity */, text, duration);
         toast.show();
 
-        // Move to the details page
+        // Move to the details page and pass the type of details needed
         Intent intent = new Intent(this, DetailsActivity.class);
+
+        intent.putExtra("detailsType", "support");
+
         startActivity(intent);
     }
 }
