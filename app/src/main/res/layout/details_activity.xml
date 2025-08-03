@@ -31,6 +31,7 @@
                 android:id="@+id/pageLogo"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:src="@drawable/img_btn_facilities"
                 android:layout_gravity="center"/>
 
@@ -38,6 +39,7 @@
                 android:id="@+id/bannerText"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:layout_alignLeft="@+id/mainBanner"
                 android:layout_alignTop="@+id/mainBanner"
                 android:layout_alignRight="@+id/mainBanner"
