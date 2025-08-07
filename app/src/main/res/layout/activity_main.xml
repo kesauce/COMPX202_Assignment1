@@ -20,15 +20,16 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:scaleType="centerCrop"
-            android:src="@drawable/img_main_banner"/>
+            android:src="@drawable/img_main_banner"
+            android:contentDescription="@string/main_banner"/>
 
         <TextView
             android:id="@+id/textBanner"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_alignLeft="@+id/mainBanner"
+            android:layout_alignStart="@+id/mainBanner"
             android:layout_alignTop="@+id/mainBanner"
-            android:layout_alignRight="@+id/mainBanner"
+            android:layout_alignEnd="@+id/mainBanner"
             android:layout_alignBottom="@+id/mainBanner"
             android:layout_margin="1dp"
             android:gravity="center"
@@ -50,6 +51,7 @@
           android:layout_width="match_parent"
           android:layout_height="0dp"
           android:layout_weight="1"
+          android:baselineAligned="false"
           android:orientation="horizontal">
 
           <!-- Facilities -->
@@ -69,7 +71,8 @@
                   android:adjustViewBounds="true"
                   android:src="@drawable/img_btn_facilities"
                   android:background="@drawable/button_selector"
-                  android:onClick="facilitiesToast"/>
+                  android:onClick="facilitiesToast"
+                  android:contentDescription="@string/facilities_logo"/>
 
               <TextView
                   android:layout_width="wrap_content"
@@ -97,7 +100,8 @@
                   android:adjustViewBounds="true"
                   android:src="@drawable/img_btn_events"
                   android:background="@drawable/button_selector"
-                  android:onClick="eventsToast"/>
+                  android:onClick="eventsToast"
+                  android:contentDescription="@string/events_logo"/>
 
               <TextView
                   android:layout_width="wrap_content"
@@ -116,6 +120,7 @@
           android:layout_width="match_parent"
           android:layout_height="0dp"
           android:layout_weight="1"
+          android:baselineAligned="false"
           android:orientation="horizontal">
 
           <!-- Clubs -->
@@ -134,7 +139,8 @@
                   android:adjustViewBounds="true"
                   android:src="@drawable/img_btn_clubs"
                   android:background="@drawable/button_selector"
-                  android:onClick="clubsToast"/>
+                  android:onClick="clubsToast"
+                  android:contentDescription="@string/clubs_logo"/>
 
               <TextView
                   android:layout_width="wrap_content"
@@ -162,7 +168,8 @@
                   android:adjustViewBounds="true"
                   android:src="@drawable/img_btn_support"
                   android:background="@drawable/button_selector"
-                  android:onClick="supportToast"/>
+                  android:onClick="supportToast"
+                  android:contentDescription="@string/support_logo"/>
 
               <TextView
                   android:layout_width="wrap_content"

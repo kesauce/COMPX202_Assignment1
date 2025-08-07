@@ -5,4 +5,10 @@
     <string name="events">Events</string>
     <string name="clubs">Clubs</string>
     <string name="support">Support</string>
+    <string name="main_banner">Main banner of the application</string>
+    <string name="main_logo">Main logo of the application</string>
+    <string name="facilities_logo">Facilities logo of the application</string>
+    <string name="events_logo">Events logo of the application</string>
+    <string name="clubs_logo">Clubs logo of the application</string>
+    <string name="support_logo">Support logo of the application</string>
 </resources>
